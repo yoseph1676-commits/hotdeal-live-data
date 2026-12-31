@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.coupang_live.*.tmp
+.DS_Store
